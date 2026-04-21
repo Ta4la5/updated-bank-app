@@ -1,0 +1,14 @@
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\bin\Debug\net10.0\Bank App Updated.exe
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\bin\Debug\net10.0\Bank App Updated.deps.json
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\bin\Debug\net10.0\Bank App Updated.runtimeconfig.json
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\bin\Debug\net10.0\Bank App Updated.dll
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\bin\Debug\net10.0\Bank App Updated.pdb
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\obj\Debug\net10.0\Bank App Updated.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\obj\Debug\net10.0\Bank App Updated.AssemblyInfoInputs.cache
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\obj\Debug\net10.0\Bank App Updated.AssemblyInfo.cs
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\obj\Debug\net10.0\Bank App Updated.csproj.CoreCompileInputs.cache
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\obj\Debug\net10.0\Bank App Updated.dll
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\obj\Debug\net10.0\refint\Bank App Updated.dll
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\obj\Debug\net10.0\Bank App Updated.pdb
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\obj\Debug\net10.0\Bank App Updated.genruntimeconfig.cache
+C:\Users\TOLUWALEYI\source\repos\Bank App Updated\Bank App Updated\obj\Debug\net10.0\ref\Bank App Updated.dll
